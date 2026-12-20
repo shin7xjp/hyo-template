@@ -231,6 +231,12 @@ public class MainActivity extends Activity implements SurfaceHolder.Callback {
         nativeOnDarkModeChanged(nightMask == Configuration.UI_MODE_NIGHT_YES);
     }
 
+    @Override
+    protected void onDestroy() {
+        BridgeRegistry.destroyAll();
+        super.onDestroy();
+    }
+
     // Native JNI functions implemented in hyo-core
     private native void nativeInit(Object assetManager, float density);
     private native void nativeSurfaceCreated(Surface surface);

@@ -15,7 +15,7 @@ android {
     sourceSets {
         getByName("main") {
             // Include app assets (e.g. fonts), project root src/, and project root packages/
-            assets.srcDirs("src/main/assets", "../../src", "../../packages")
+            assets.srcDirs("src/main/assets", "../../src", "../../packages", "../../assets")
         }
     }
 
